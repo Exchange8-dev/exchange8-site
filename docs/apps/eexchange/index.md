@@ -1,7 +1,11 @@
 ---
 sidebar_position: 1
+title: "eExchange - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-eexchange/edit/main/PRODUCT.md
 ---
-
 # eExchange - the trading app
 
 The exchange's member-facing trading app: order entry tickets, the
@@ -22,9 +26,4 @@ the BFF proxy like every platform app.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/eexchange/) - the maintainer's README in the consolidated reference section.
 

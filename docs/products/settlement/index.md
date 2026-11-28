@@ -1,7 +1,11 @@
 ---
-sidebar_position: 8
+sidebar_position: 1
+title: "Exchange8:Settlement - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-settlement/edit/main/PRODUCT.md
 ---
-
 # Exchange8:Settlement - external settlement integrations
 
 The external settlement integrations service: novation (the central
@@ -17,13 +21,4 @@ give-up/give-in flows.
   at external custodians integrate through their own rails.
 - **Give-up / give-in** - broker-to-clearing-broker transfers with
   full audit on both sides.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/settlement/) - the maintainer's README in the consolidated reference section.
 

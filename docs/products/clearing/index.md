@@ -1,7 +1,11 @@
 ---
-sidebar_position: 7
+sidebar_position: 1
+title: "Exchange8:Clearing - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-clearing/edit/main/PRODUCT.md
 ---
-
 # Exchange8:Clearing - the event-sourced ledger
 
 The event-sourced order/trade ledger: it consumes order and trade
@@ -17,13 +21,4 @@ are rebuildable from replay.
   clearing tier's own tables, FORCE-RLS'd like every tenant table.
 - **Downstream feed** - the ledger feeds Settlement (novation,
   custody), Margin (position revaluation), and Reporting.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/clearing/) - the maintainer's README in the consolidated reference section.
 

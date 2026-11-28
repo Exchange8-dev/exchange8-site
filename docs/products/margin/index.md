@@ -1,7 +1,11 @@
 ---
-sidebar_position: 9
+sidebar_position: 1
+title: "Exchange8:Margin - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-margin/edit/main/PRODUCT.md
 ---
-
 # Exchange8:Margin - derivatives risk engine
 
 The asynchronous, stateful derivatives-risk engine: it owns the
@@ -19,13 +23,4 @@ events; and issues margin calls.
 - **Margin calls** - shortfall detection issues calls with the full
   input snapshot; calls settle through the clearing tier's
   obligations.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/margin/) - the maintainer's README in the consolidated reference section.
 

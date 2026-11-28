@@ -1,7 +1,11 @@
 ---
-sidebar_position: 5
+sidebar_position: 1
+title: "Exchange8:Risk - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-risk/edit/main/PRODUCT.md
 ---
-
 # Exchange8:Risk - synchronous pre-trade authorization
 
 The synchronous pre-trade authorization service: every order the
@@ -20,13 +24,4 @@ securities checked on the submission path, never after the fact.
 - **Deterministic decisions** - the same member state and order
   always produce the same decision - auditable with the full input
   snapshot.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/risk/) - the maintainer's README in the consolidated reference section.
 

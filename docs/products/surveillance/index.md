@@ -1,7 +1,11 @@
 ---
-sidebar_position: 14
+sidebar_position: 1
+title: "Exchange8:Surveillance - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-surveillance/edit/main/PRODUCT.md
 ---
-
 # Exchange8:Surveillance - market abuse detection
 
 The market-surveillance service: the compliance tier that detects
@@ -20,13 +24,4 @@ close, and more.
 - **Event-sourced evidence** - the triggering event sequence
   persists with the case - the evidence is replayable, not
   summarized.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/surveillance/) - the maintainer's README in the consolidated reference section.
 

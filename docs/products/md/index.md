@@ -1,7 +1,11 @@
 ---
-sidebar_position: 11
+sidebar_position: 1
+title: "Exchange8:MD - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-md/edit/main/PRODUCT.md
 ---
-
 # Exchange8:MD - consolidated market data
 
 The consolidated market-data publisher: it consumes matching-engine
@@ -17,13 +21,4 @@ analytics.
   transport conventions; REST snapshots for the app.
 - **Deterministic publication** - the same trade stream always
   produces the same published series.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/md/) - the maintainer's README in the consolidated reference section.
 

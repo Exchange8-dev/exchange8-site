@@ -1,7 +1,11 @@
 ---
-sidebar_position: 13
+sidebar_position: 1
+title: "Exchange8:Regulatory - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-regulatory/edit/main/PRODUCT.md
 ---
-
 # Exchange8:Regulatory - multi-jurisdiction reporting
 
 The multi-jurisdiction regulatory reporting service: reportable
@@ -18,13 +22,4 @@ environment, and tracks the per-jurisdiction submission lifecycle.
   amend with the full audit trail the platform mandates.
 - **Configuration over code** - jurisdictions are data; a new regime
   is a configuration entry, not a release.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/regulatory/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "Exchange8:OMS - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-oms/edit/main/PRODUCT.md
 ---
-
 # Exchange8:OMS - peg, iceberg & conditional orders
 
 The peg/iceberg supervision and conditional-order trigger engine: it
@@ -21,13 +25,4 @@ only when their trigger fires.
 - **Conditional orders** - stop, OCO, and bracket orders rest in the
   trigger engine (never in the ME book) and release when the market
   condition fires.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/oms/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 3
+sidebar_position: 1
+title: "Exchange8:ME - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-me/edit/main/PRODUCT.md
 ---
-
 # Exchange8:ME - the matching engine
 
 The deterministic central-limit-order-book matching core: it accepts
@@ -19,13 +23,4 @@ downstream tier consumes.
 - **Event fan-out** - order, trade, and status events publish to the
   venue flow: MD (public data), Clearing (ledger projection),
   Regulatory/Surveillance (reportable activity).
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/me/) - the maintainer's README in the consolidated reference section.
 

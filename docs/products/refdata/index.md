@@ -1,7 +1,11 @@
 ---
-sidebar_position: 12
+sidebar_position: 1
+title: "Exchange8:RefData - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-refdata/edit/main/PRODUCT.md
 ---
-
 # Exchange8:RefData - the reference-data authority
 
 The reference-data authority: the security master, markets, MIC
@@ -18,13 +22,4 @@ against.
 - **Member registration** - firms, customers, and their entitlements
   register here; the authorization tiers consume it through
   reference, not direct table access.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/refdata/) - the maintainer's README in the consolidated reference section.
 

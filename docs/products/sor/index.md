@@ -1,7 +1,11 @@
 ---
-sidebar_position: 6
+sidebar_position: 1
+title: "Exchange8:SOR - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Exchange8-dev/exchange8-sor/edit/main/PRODUCT.md
 ---
-
 # Exchange8:SOR - smart order routing
 
 The smart order router: it routes orders to external venues and home
@@ -19,13 +23,4 @@ market sees the full picture.
 - **Venue state supervision** - venue sessions, health, and
   entitlements managed with the same certificate identity as every
   other edge.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/sor/) - the maintainer's README in the consolidated reference section.
 

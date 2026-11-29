@@ -45,7 +45,7 @@ custom_edit_url: https://github.com/Exchange8-dev/exchange8-eexchange/edit/main/
 | Halting rules, market protection logic | Exchange8:Gateway / market-protection engine |
 | Trade bust/amend business decision | Exchange8:Clearing (app only issues the request) |
 | Detecting suspicious behavior | Exchange8:Surveillance |
-| Customer, session, feed, and routing administration | Sentin8:Dash RFW admin pages |
+| Customer, session, feed, and routing administration | Sentin8:Dash SDUI admin pages |
 | Sign-in, identity, session security | Sentin8:Auth + Sentin8:BFF (platform shell) |
 | App listing/publishing | `app-listing.json` → Sentin8:App |
 
@@ -164,7 +164,7 @@ current state, not a stale picture.
 - Advanced order types on the ticket (pegged, iceberg) and a pre-submit
   risk preview: pending business sign-off on the ticket layout.
 - Whether market-control parity (per-book state wall, market-wide halt)
-  belongs in the app at all or stays a Dash RFW admin surface only.
+  belongs in the app at all or stays a Dash SDUI admin surface only.
 - Alert acknowledgement from the app (currently read-only) - needs a
   business decision on scope for operators on mobile.
 

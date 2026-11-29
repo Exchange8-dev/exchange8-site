@@ -33,7 +33,7 @@ custom_edit_url: https://github.com/Exchange8-dev/exchange8-eexchange/edit/main/
 | Token exchange/down-scoping, proxy routing, tenant resolution | Sentin8:BFF |
 | Order matching, books of record, market data | Exchange8 services (gateway, me, md) |
 | Halts, busts, surveillance cases | Exchange8 services (gateway/clearing, surveillance) |
-| Admin surfaces (market-state wall, cascade, sessions, feeds) | Sentin8:Dash RFW pages (per-service `/v1/admin/ui/*`) |
+| Admin surfaces (market-state wall, cascade, sessions, feeds) | Sentin8:Dash SDUI pages (per-service `/v1/admin/ui/*`) |
 | App-Store listing contract | `app-listing.json` → Sentin8:App |
 
 **System context** - the app sits at the platform edge; the trust

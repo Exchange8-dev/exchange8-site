@@ -145,7 +145,7 @@
           }
         },
         "security": [],
-        "description": "Auctions snapshot.\n\nthe durable auction sessions (RFW table\ndata; RLS-scoped read of `me.auction`)."
+        "description": "Auctions snapshot.\n\nthe durable auction sessions (SDUI table\ndata; RLS-scoped read of `me.auction`)."
       }
     },
     "/v1/admin/engine": {
@@ -154,7 +154,7 @@
           "exchange8-admin"
         ],
         "summary": "`POST /v1/admin/engine`",
-        "description": "Read-only: the engine state is read in-process under the shard locks\n(books are memory-resident; the RLS pipeline applies because the reader\nis the caller's own process and the payload is engine state, not tenant\nrows). Gate: the declared `exchange8:order:read` admin scope.\n\nthe engine snapshot (RFW table data).",
+        "description": "Read-only: the engine state is read in-process under the shard locks\n(books are memory-resident; the RLS pipeline applies because the reader\nis the caller's own process and the payload is engine state, not tenant\nrows). Gate: the declared `exchange8:order:read` admin scope.\n\nthe engine snapshot (SDUI table data).",
         "operationId": "engine_snapshot",
         "responses": {
           "200": {
@@ -665,11 +665,11 @@
         "operationId": "admin_ui_auctions_page",
         "responses": {
           "200": {
-            "description": "RFW page definition",
+            "description": "SDUI page definition",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/AdminRfwPage"
+                  "$ref": "#/components/schemas/AdminSduiPage"
                 }
               }
             }
@@ -682,7 +682,7 @@
           }
         },
         "security": [],
-        "description": "Admin ui auctions page.\n\nthe auctions RFW page definition."
+        "description": "Admin ui auctions page.\n\nthe auctions SDUI page definition."
       }
     },
     "/v1/admin/ui/engine": {
@@ -694,11 +694,11 @@
         "operationId": "admin_ui_engine_page",
         "responses": {
           "200": {
-            "description": "RFW page definition",
+            "description": "SDUI page definition",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/AdminRfwPage"
+                  "$ref": "#/components/schemas/AdminSduiPage"
                 }
               }
             }
@@ -711,7 +711,7 @@
           }
         },
         "security": [],
-        "description": "Admin ui engine page.\n\nthe RFW page definition (Dash renders it).\nGate: the page's declared scope (the `exchange8:order:read` admin\nvocabulary; the step-5 mirror admits the platform-admin trio)."
+        "description": "Admin ui engine page.\n\nthe SDUI page definition (Dash renders it).\nGate: the page's declared scope (the `exchange8:order:read` admin\nvocabulary; the step-5 mirror admits the platform-admin trio)."
       }
     },
     "/v1/health": {
@@ -740,8 +740,8 @@
   },
   "components": {
     "schemas": {
-      "AdminRfwPage": {
-        "description": "The RFW page-definition document (transparent renderer-contract JSON;\nthe local auction/engine page builder emits the renderer contract)."
+      "AdminSduiPage": {
+        "description": "The SDUI page-definition document (transparent renderer-contract JSON;\nthe local auction/engine page builder emits the renderer contract)."
       },
       "AttributeUpserted": {
         "type": "object",
@@ -921,7 +921,7 @@
       },
       "PolicyModeBody": {
         "type": "object",
-        "description": "`POST /v1/admin/policy-sets/{mode}` body (RFW row actions).",
+        "description": "`POST /v1/admin/policy-sets/{mode}` body (SDUI row actions).",
         "required": [
           "policy_set_name"
         ],
@@ -1024,7 +1024,7 @@
       },
       "PolicySetRow": {
         "type": "object",
-        "description": "One policy set in the list view (the RFW row shape).",
+        "description": "One policy set in the list view (the SDUI row shape).",
         "required": [
           "id",
           "policy_set_name",
@@ -1047,7 +1047,7 @@
           },
           "id": {
             "type": "string",
-            "description": "The set name; doubles as the RFW row id."
+            "description": "The set name; doubles as the SDUI row id."
           },
           "mode": {
             "type": "string",
@@ -1366,7 +1366,7 @@
     },
     {
       "name": "exchange8-admin",
-      "description": "Exchange8 admin surface (RFW)"
+      "description": "Exchange8 admin surface (SDUI)"
     },
     {
       "name": "policy",

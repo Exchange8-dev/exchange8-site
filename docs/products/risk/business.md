@@ -48,7 +48,7 @@ custom_edit_url: https://github.com/Exchange8-dev/exchange8-risk/edit/main/BUSIN
 | Reservation ledger & trail | Day-so-far consumption rebuilt at start-of-day from clearing data; every reservation transition durably recorded |
 | Limit administration | Runtime limit definitions per scope (connection / trader / customer / account) and currency, enable/disable without service restarts |
 | Exposure publication | Per-environment exposure snapshots published realtime for operations and downstream consumers |
-| Admin surfaces | Shield policy administration and declared RFW admin pages (`limits`, `reservations`) |
+| Admin surfaces | Shield policy administration and declared SDUI admin pages (`limits`, `reservations`) |
 
 ### What the service does NOT own (business boundary)
 

@@ -1,1 +1,1 @@
-{"responses":{"200":{"description":"RFW page definition","content":{"application/json":{"schema":{"description":"The RFW page-definition document (transparent renderer-contract JSON).","title":"AdminRfwPage"}}}},"403":{"description":"Forbidden"},"404":{"description":"Unknown page"}}}
+{"responses":{"200":{"description":"SDUI page definition","content":{"application/json":{"schema":{"description":"The SDUI page-definition document (transparent renderer-contract JSON).","title":"AdminSduiPage"}}}},"403":{"description":"Forbidden"},"404":{"description":"Unknown page"}}}

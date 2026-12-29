@@ -240,5 +240,13 @@
       "href": "https://trade8.dev/"
     }
   ],
-  "crossrefs": []
+  "crossrefs": [],
+  "ogCard": {
+    "motif": "orderbook",
+    "descriptor": [
+      "Deterministic matching, pre-trade risk,",
+      "clearing, settlement and market data."
+    ],
+    "footer": "Securities venue  ·  Matching  ·  Clearing"
+  }
 }
